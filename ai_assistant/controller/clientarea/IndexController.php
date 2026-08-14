@@ -17,7 +17,7 @@ class IndexController extends \app\home\controller\PluginHomeBaseController
             'knowledge'        => ['默认' => 'AI配置未找到，请联系管理员设置。'],
             'quick_questions'  => [],
             'welcome_links'    => [],
-            'page_url'         => '/addons?_plugin=ai_assistant&_controller=index&_action=index',
+            'page_url'         => '/ai_assistant',
             'openai_key'       => '',
             'openai_url'       => 'https://api.openai.com/v1/chat/completions',
             'openai_model'     => 'gpt-3.5-turbo',

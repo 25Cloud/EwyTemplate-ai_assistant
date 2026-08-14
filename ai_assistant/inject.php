@@ -40,7 +40,7 @@ foreach ($__ai_skip_paths as $__p) {
 $__ai_kb    = json_encode($__ai_conf['knowledge']      ?? [], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
 $__ai_qq    = json_encode($__ai_conf['quick_questions'] ?? [], JSON_UNESCAPED_UNICODE);
 $__ai_wl    = json_encode($__ai_conf['welcome_links']   ?? [], JSON_UNESCAPED_UNICODE);
-$__ai_pu    = $__ai_conf['page_url'] ?? '/addons?_plugin=ai_assistant&_controller=index&_action=index';
+$__ai_pu    = $__ai_conf['page_url'] ?? '/ai_assistant';
 $__ai_retry = (int)($__ai_conf['openai_retry'] ?? 3);
 ?>
 <style>

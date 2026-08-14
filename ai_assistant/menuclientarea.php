@@ -3,8 +3,8 @@
 // 但系统支持目录名，注册后立即修复。
 register_shutdown_function(function () {
     \think\Db::name('nav')->where('plugin', 'AiAssistant')->update([
-        'url' => 'addons?_plugin=ai_assistant&_controller=index&_action=index'
+        'url' => 'ai_assistant'
     ]);
 });
 
-return [["name" => "AI智能助手", "url" => "AiAssistant://Index/index", "fa_icon" => "bx bx-bot", "lang" => ["chinese" => "AI智能助手", "chinese_tw" => "AI智能助手", "english" => "AI Assistant"], "child" => []]];
+return [["name" => "AI智能助手", "url" => "ai_assistant", "fa_icon" => "bx bx-bot", "lang" => ["chinese" => "AI智能助手", "chinese_tw" => "AI智能助手", "english" => "AI Assistant"], "child" => []]];

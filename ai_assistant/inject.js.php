@@ -62,7 +62,7 @@ if (!$__ai_floating) {
 $__ai_K    = json_encode($__ai_conf['knowledge']        ?? new \stdClass, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
 $__ai_QS   = json_encode($__ai_conf['quick_questions']  ?? [], JSON_UNESCAPED_UNICODE);
 $__ai_WL   = json_encode($__ai_conf['welcome_links']    ?? [], JSON_UNESCAPED_UNICODE);
-$__ai_PU   = json_encode($__ai_conf['page_url'] ?? '/addons?_plugin=ai_assistant&_controller=index&_action=index');
+$__ai_PU   = json_encode($__ai_conf['page_url'] ?? '/ai_assistant');
 $__ai_RT   = (int)($__ai_conf['openai_retry'] ?? 3);
 $__ai_ON   = $__ai_floating ? 'true' : 'false';
 

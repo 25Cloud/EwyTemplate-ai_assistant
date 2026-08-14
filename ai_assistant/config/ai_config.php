@@ -125,5 +125,5 @@ return [
     ],
 
     // 独立页URL（插件渲染的完整页面）
-    'page_url' => '/addons?_plugin=ai_assistant&_controller=index&_action=index'
+    'page_url' => '/ai_assistant'
 ];
